@@ -13,10 +13,10 @@
 
 <div align="center">
 
-<a href="https://skillicons.dev/icons?i=rust%2Cc%2Ccpp%2Clinux%2Candroid%2Cpython%2Cts%2Cbash%2Cgit%2Cgithubactions&amp;theme=light">
+<a href="https://skillicons.dev/icons?i=rust%2Cc%2Ccpp%2Clinux%2Candroidstudio%2Cpython%2Cts%2Cbash%2Cgit%2Cgithubactions&amp;theme=light">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cc%2Ccpp%2Clinux%2Candroid%2Cpython%2Cts%2Cbash%2Cgit%2Cgithubactions&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=rust%2Cc%2Ccpp%2Clinux%2Candroid%2Cpython%2Cts%2Cbash%2Cgit%2Cgithubactions&amp;theme=light" alt="Rust, C, C++, Linux, Android, Python, TypeScript, Bash, Git, GitHub Actions" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cc%2Ccpp%2Clinux%2Candroidstudio%2Cpython%2Cts%2Cbash%2Cgit%2Cgithubactions&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=rust%2Cc%2Ccpp%2Clinux%2Candroidstudio%2Cpython%2Cts%2Cbash%2Cgit%2Cgithubactions&amp;theme=light" alt="Rust, C, C++, Linux, Android Studio, Python, TypeScript, Bash, Git, GitHub Actions" />
 </picture>
 </a>
 
@@ -24,39 +24,12 @@
 
 ## ✨ 精选项目 | Featured Projects
 
-<div align="center">
-
-<p>
-<a href="https://github.com/Catinst/rubens-6.12-kernel">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api/pin/?username=Catinst&amp;repo=rubens-6.12-kernel&amp;theme=dark&amp;hide_border=true&amp;title_color=7DD3FC&amp;icon_color=7DD3FC&amp;text_color=C9D1D9&amp;bg_color=0D1117" />
-  <img src="https://github-readme-stats-one-bice.vercel.app/api/pin/?username=Catinst&amp;repo=rubens-6.12-kernel&amp;theme=default&amp;hide_border=true&amp;title_color=2B6CB0&amp;icon_color=2B6CB0&amp;text_color=434D56&amp;bg_color=F4F9FF" alt="rubens-6.12-kernel" width="400" />
-</picture>
-</a>
-<a href="https://github.com/Catinst/Skyward-rubens">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api/pin/?username=Catinst&amp;repo=Skyward-rubens&amp;theme=dark&amp;hide_border=true&amp;title_color=7DD3FC&amp;icon_color=7DD3FC&amp;text_color=C9D1D9&amp;bg_color=0D1117" />
-  <img src="https://github-readme-stats-one-bice.vercel.app/api/pin/?username=Catinst&amp;repo=Skyward-rubens&amp;theme=default&amp;hide_border=true&amp;title_color=2B6CB0&amp;icon_color=2B6CB0&amp;text_color=434D56&amp;bg_color=F4F9FF" alt="Skyward-rubens" width="400" />
-</picture>
-</a>
-</p>
-
-<p>
-<a href="https://github.com/Catinst/SnowColorOSFace">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api/pin/?username=Catinst&amp;repo=SnowColorOSFace&amp;theme=dark&amp;hide_border=true&amp;title_color=7DD3FC&amp;icon_color=7DD3FC&amp;text_color=C9D1D9&amp;bg_color=0D1117" />
-  <img src="https://github-readme-stats-one-bice.vercel.app/api/pin/?username=Catinst&amp;repo=SnowColorOSFace&amp;theme=default&amp;hide_border=true&amp;title_color=2B6CB0&amp;icon_color=2B6CB0&amp;text_color=434D56&amp;bg_color=F4F9FF" alt="SnowColorOSFace" width="400" />
-</picture>
-</a>
-<a href="https://github.com/Catinst/agy-wallpaper">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api/pin/?username=Catinst&amp;repo=agy-wallpaper&amp;theme=dark&amp;hide_border=true&amp;title_color=7DD3FC&amp;icon_color=7DD3FC&amp;text_color=C9D1D9&amp;bg_color=0D1117" />
-  <img src="https://github-readme-stats-one-bice.vercel.app/api/pin/?username=Catinst&amp;repo=agy-wallpaper&amp;theme=default&amp;hide_border=true&amp;title_color=2B6CB0&amp;icon_color=2B6CB0&amp;text_color=434D56&amp;bg_color=F4F9FF" alt="agy-wallpaper" width="400" />
-</picture>
-</a>
-</p>
-
-</div>
+| 项目 | 简介 | 技术 / Star |
+| :--- | :--- | :--- |
+| **[rubens-6.12-kernel](https://github.com/Catinst/rubens-6.12-kernel)** | Redmi K50 (`rubens` / MT6895) Linux 6.12 GKI 内核移植（ACK 6.12.58 / KMI 6） | ![C](https://img.shields.io/badge/C-2B6CB0?style=flat-square) ![Stars](https://img.shields.io/github/stars/Catinst/rubens-6.12-kernel?style=flat-square&color=2B6CB0) |
+| **[Skyward-rubens](https://github.com/Catinst/Skyward-rubens)** | 纯 Rust 从零编写的 Android Recovery（解密 / OTA / 备份 / ADB / Fastbootd） | ![Rust](https://img.shields.io/badge/Rust-2B6CB0?style=flat-square) ![Stars](https://img.shields.io/github/stars/Catinst/Skyward-rubens?style=flat-square&color=2B6CB0) |
+| **[SnowColorOSFace](https://github.com/Catinst/SnowColorOSFace)** | 小米 MTK Treble 人脸识别 AIDL v4 兼容层（Redmi K50 + ColorOS 17 实测通过） | ![C++](https://img.shields.io/badge/C%2B%2B-2B6CB0?style=flat-square) ![Stars](https://img.shields.io/github/stars/Catinst/SnowColorOSFace?style=flat-square&color=2B6CB0) |
+| **[agy-wallpaper](https://github.com/Catinst/agy-wallpaper)** | Antigravity 2.0 背景壁纸、Wallpaper Engine 导入与全界面毛玻璃美化插件 | ![TypeScript](https://img.shields.io/badge/TypeScript-2B6CB0?style=flat-square) ![Stars](https://img.shields.io/github/stars/Catinst/agy-wallpaper?style=flat-square&color=2B6CB0) |
 
 ## 📊 GitHub 统计 | GitHub Stats
 

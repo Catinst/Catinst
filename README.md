@@ -1,13 +1,52 @@
 <div align="center">
 
-<a href="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=22&amp;duration=3500&amp;pause=1200&amp;color=2B6CB0&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=60&amp;lines=%E2%9D%84%EF%B8%8F+Snownight+%E3%81%AE%E5%B0%8F%E7%AA%9D+%7C+Catinst%27s+Home+%E2%9D%84%EF%B8%8F%3BLinux+Kernel+%E2%80%A2+Rust+%E2%80%A2+Android+HAL+%26+Treble%3BKeep+hacking%2C+stay+curious%21+%E2%9C%A8">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=22&amp;duration=3500&amp;pause=1200&amp;color=7DD3FC&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=60&amp;lines=%E2%9D%84%EF%B8%8F+Snownight+%E3%81%AE%E5%B0%8F%E7%AA%9D+%7C+Catinst%27s+Home+%E2%9D%84%EF%B8%8F%3BLinux+Kernel+%E2%80%A2+Rust+%E2%80%A2+Android+HAL+%26+Treble%3BKeep+hacking%2C+stay+curious%21+%E2%9C%A8" />
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=22&amp;duration=3500&amp;pause=1200&amp;color=2B6CB0&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=60&amp;lines=%E2%9D%84%EF%B8%8F+Snownight+%E3%81%AE%E5%B0%8F%E7%AA%9D+%7C+Catinst%27s+Home+%E2%9D%84%EF%B8%8F%3BLinux+Kernel+%E2%80%A2+Rust+%E2%80%A2+Android+HAL+%26+Treble%3BKeep+hacking%2C+stay+curious%21+%E2%9C%A8" alt="Typing SVG" width="560" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <img src="./assets/hero-light.svg" alt="Snownight Aurora Hero Banner" width="100%" />
+</picture>
+
+<br/>
+
+<a href="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=18&amp;duration=3400&amp;pause=1200&amp;color=2B6CB0&amp;center=true&amp;vCenter=true&amp;width=580&amp;height=44&amp;lines=%E2%9D%84%EF%B8%8F+%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0+Snownight+%E3%81%AE%E9%9B%AA%E5%A4%9C%E5%B0%8F%E7%AA%9D+%E2%9D%84%EF%B8%8F%3BPorting+Linux+6.12+GKI+%26+Pure-Rust+HALs+for+Redmi+K50%3BKeep+hacking%2C+stay+curious%21+%E2%9C%A8">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=18&amp;duration=3400&amp;pause=1200&amp;color=7DD3FC&amp;center=true&amp;vCenter=true&amp;width=580&amp;height=44&amp;lines=%E2%9D%84%EF%B8%8F+%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0+Snownight+%E3%81%AE%E9%9B%AA%E5%A4%9C%E5%B0%8F%E7%AA%9D+%E2%9D%84%EF%B8%8F%3BPorting+Linux+6.12+GKI+%26+Pure-Rust+HALs+for+Redmi+K50%3BKeep+hacking%2C+stay+curious%21+%E2%9C%A8" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=18&amp;duration=3400&amp;pause=1200&amp;color=2B6CB0&amp;center=true&amp;vCenter=true&amp;width=580&amp;height=44&amp;lines=%E2%9D%84%EF%B8%8F+%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0+Snownight+%E3%81%AE%E9%9B%AA%E5%A4%9C%E5%B0%8F%E7%AA%9D+%E2%9D%84%EF%B8%8F%3BPorting+Linux+6.12+GKI+%26+Pure-Rust+HALs+for+Redmi+K50%3BKeep+hacking%2C+stay+curious%21+%E2%9C%A8" alt="Typing SVG" width="580" />
 </picture>
 </a>
 
 </div>
+
+---
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <h3>❄️ 关于我 | About Me</h3>
+      <p>Hi，我是 <strong>Snownight（@Catinst）</strong>，热爱底层折腾的 Android / Linux / Rust 开发者。</p>
+      <ul>
+        <li>🐧 <strong>内核移植</strong>：折腾 Redmi K50 (<code>rubens</code> / MT6895) Linux 6.12 GKI 跨代内核</li>
+        <li>🦀 <strong>纯 Rust 系统件</strong>：用 Rust 重写 Android Recovery、AIDL/HIDL HAL 桥接与系统守护进程</li>
+        <li>📱 <strong>跨 ROM 适配</strong>：HyperOS / ColorOS 17 Treble 底层兼容与 SELinux Enforcing 调教</li>
+        <li>🎨 <strong>桌面与工具</strong>：顺手写点好玩的插件与自动化构建流水线</li>
+      </ul>
+      <p align="left">
+        <a href="https://github.com/Catinst">
+          <img src="https://img.shields.io/badge/GitHub-Catinst-2B6CB0?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+        </a>
+        <img src="https://img.shields.io/badge/Device-Redmi%20K50%20(MT6895)-1E40AF?style=flat-square&amp;logo=xiaomi&amp;logoColor=white" alt="Device" />
+        <img src="https://img.shields.io/badge/Kernel-Linux%206.12%20GKI-0284C7?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Kernel" />
+      </p>
+    </td>
+    <td width="48%" valign="middle" align="center">
+      <a href="https://github-readme-stats-one-bice.vercel.app/api?username=Catinst&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;title_color=2B6CB0&amp;icon_color=2B6CB0&amp;text_color=434D56&amp;bg_color=F4F9FF">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=Catinst&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;title_color=7DD3FC&amp;icon_color=7DD3FC&amp;text_color=C9D1D9&amp;bg_color=0D1117" />
+          <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Catinst&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;title_color=2B6CB0&amp;icon_color=2B6CB0&amp;text_color=434D56&amp;bg_color=F4F9FF" alt="GitHub Stats" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## 💻 技术栈 | Tech Stack
 
@@ -31,26 +70,17 @@
 | **[SnowColorOSFace](https://github.com/Catinst/SnowColorOSFace)** | 小米 MTK Treble 人脸识别 AIDL v4 兼容层（Redmi K50 + ColorOS 17 实测通过） | ![C++](https://img.shields.io/badge/C%2B%2B-2B6CB0?style=flat-square) ![Stars](https://img.shields.io/github/stars/Catinst/SnowColorOSFace?style=flat-square&color=2B6CB0) |
 | **[agy-wallpaper](https://github.com/Catinst/agy-wallpaper)** | Antigravity 2.0 背景壁纸、Wallpaper Engine 导入与全界面毛玻璃美化插件 | ![TypeScript](https://img.shields.io/badge/TypeScript-2B6CB0?style=flat-square) ![Stars](https://img.shields.io/github/stars/Catinst/agy-wallpaper?style=flat-square&color=2B6CB0) |
 
-## 📊 GitHub 统计 | GitHub Stats
+## 📊 贡献与数据 | GitHub Activity
 
 <div align="center">
 
 <p>
-<a href="https://github-readme-stats-one-bice.vercel.app/api?username=Catinst&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;title_color=2B6CB0&amp;icon_color=2B6CB0&amp;text_color=434D56&amp;bg_color=F4F9FF">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=Catinst&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;title_color=7DD3FC&amp;icon_color=7DD3FC&amp;text_color=C9D1D9&amp;bg_color=0D1117" />
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Catinst&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;title_color=2B6CB0&amp;icon_color=2B6CB0&amp;text_color=434D56&amp;bg_color=F4F9FF" alt="GitHub Stats" width="432" />
-</picture>
-</a>
 <a href="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Catinst&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;title_color=2B6CB0&amp;text_color=434D56&amp;bg_color=F4F9FF&amp;icon_color=2B6CB0">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Catinst&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;title_color=7DD3FC&amp;text_color=C9D1D9&amp;bg_color=0D1117&amp;icon_color=7DD3FC" />
   <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Catinst&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;title_color=2B6CB0&amp;text_color=434D56&amp;bg_color=F4F9FF&amp;icon_color=2B6CB0" alt="Top Languages" width="350" />
 </picture>
 </a>
-</p>
-
-<p>
 <a href="https://github-readme-streak-stats.herokuapp.com/?user=Catinst&amp;theme=default&amp;hide_border=true&amp;ring=2B6CB0&amp;fire=2B6CB0&amp;currStreakLabel=2B6CB0&amp;background=F4F9FF">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Catinst&amp;theme=dark&amp;hide_border=true&amp;ring=7DD3FC&amp;fire=7DD3FC&amp;currStreakLabel=7DD3FC&amp;background=0D1117" />
@@ -86,15 +116,7 @@
 
 </div>
 
-## 📬 链接 | Links
-
-<div align="center">
-
-<a href="https://github.com/Catinst">
-  <img src="https://img.shields.io/badge/GitHub-Catinst-2B6CB0?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-</a>
-
-</div>
+---
 
 <div align="center">
 

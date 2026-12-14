@@ -1,0 +1,89 @@
+<svg width="880" height="230" viewBox="0 0 880 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyL" x1="0" y1="0" x2="880" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#F0F9FF"/>
+    </linearGradient>
+    <linearGradient id="auroraL" x1="100" y1="0" x2="780" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mtnBackL" x1="440" y1="130" x2="440" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#BFDBFE"/>
+    </linearGradient>
+    <linearGradient id="mtnFrontL" x1="440" y1="158" x2="440" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+    <clipPath id="cardClipL">
+      <rect width="880" height="230" rx="16"/>
+    </clipPath>
+    <filter id="blurL" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <style>
+      @keyframes driftL {
+        0% { transform: translateY(-10px) translateX(0px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.75; }
+        100% { transform: translateY(220px) translateX(16px); opacity: 0; }
+      }
+      .s1 { animation: driftL 9s linear infinite; }
+      .s2 { animation: driftL 12s linear infinite 2s; }
+      .s3 { animation: driftL 10.5s linear infinite 4.5s; }
+      .s4 { animation: driftL 13s linear infinite 1s; }
+      .s5 { animation: driftL 11s linear infinite 6s; }
+      .s6 { animation: driftL 8.5s linear infinite 3.2s; }
+      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Fira Code', sans-serif; font-weight: 700; }
+      .sub { font-family: 'Fira Code', 'Cascadia Code', Consolas, monospace; font-weight: 500; }
+      .pill { font-family: 'Fira Code', Consolas, monospace; font-size: 11px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClipL)">
+    <rect width="880" height="230" fill="url(#skyL)"/>
+
+    <g filter="url(#blurL)">
+      <path d="M-20 105 C 160 25, 340 140, 560 55 C 700 5, 800 80, 900 35 L 900 130 C 760 145, 620 90, 440 138 C 260 180, 110 95, -20 150 Z" fill="url(#auroraL)"/>
+    </g>
+
+    <!-- Soft Winter Sun/Halo -->
+    <circle cx="776" cy="46" r="18" fill="#FFFFFF" opacity="0.78"/>
+
+    <!-- Snow Mountains -->
+    <path d="M0 230 L0 182 L118 138 L215 176 L342 126 L465 178 L585 132 L712 174 L818 140 L880 166 L880 230 Z" fill="url(#mtnBackL)" opacity="0.55"/>
+    <path d="M0 230 L0 198 L160 168 L290 196 L450 162 L630 198 L770 168 L880 192 L880 230 Z" fill="url(#mtnFrontL)" opacity="0.45"/>
+
+    <!-- Snowflakes -->
+    <g fill="#FFFFFF">
+      <circle class="s1" cx="110" cy="0" r="2.4"/>
+      <circle class="s2" cx="240" cy="0" r="1.9"/>
+      <circle class="s3" cx="390" cy="0" r="2.5"/>
+      <circle class="s4" cx="530" cy="0" r="1.8"/>
+      <circle class="s5" cx="680" cy="0" r="2.2"/>
+      <circle class="s6" cx="810" cy="0" r="2.0"/>
+    </g>
+
+    <!-- Typography -->
+    <text x="440" y="96" text-anchor="middle" fill="#1E3A5F" font-size="42" letter-spacing="2" class="title">Snownight</text>
+    <text x="440" y="128" text-anchor="middle" fill="#2B6CB0" font-size="14.5" letter-spacing="1.2" class="sub">Catinst  ·  Linux Kernel  ·  Rust  ·  Android HAL &amp; Treble</text>
+
+    <!-- Glass Pill Tags -->
+    <g transform="translate(242, 148)">
+      <rect x="0" y="0" width="128" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.72" stroke="#2B6CB0" stroke-opacity="0.32"/>
+      <text x="64" y="16" text-anchor="middle" fill="#1E40AF" class="pill">GKI 6.12 · MT6895</text>
+
+      <rect x="140" y="0" width="116" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.72" stroke="#4F46E5" stroke-opacity="0.30"/>
+      <text x="198" y="16" text-anchor="middle" fill="#3730A3" class="pill">Pure Rust HALs</text>
+
+      <rect x="268" y="0" width="128" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.72" stroke="#0D9488" stroke-opacity="0.30"/>
+      <text x="332" y="16" text-anchor="middle" fill="#115E59" class="pill">Redmi K50 rubens</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="879" height="229" rx="15.5" stroke="#2B6CB0" stroke-opacity="0.2"/>
+  </g>
+</svg>

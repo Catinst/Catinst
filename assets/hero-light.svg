@@ -69,20 +69,8 @@
     </g>
 
     <!-- Typography -->
-    <text x="440" y="96" text-anchor="middle" fill="#1E3A5F" font-size="42" letter-spacing="2" class="title">Snownight</text>
-    <text x="440" y="128" text-anchor="middle" fill="#2B6CB0" font-size="14.5" letter-spacing="1.2" class="sub">Catinst  ·  Linux Kernel  ·  Rust  ·  Android HAL &amp; Treble</text>
-
-    <!-- Glass Pill Tags -->
-    <g transform="translate(242, 148)">
-      <rect x="0" y="0" width="128" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.72" stroke="#2B6CB0" stroke-opacity="0.32"/>
-      <text x="64" y="16" text-anchor="middle" fill="#1E40AF" class="pill">GKI 6.12 · MT6895</text>
-
-      <rect x="140" y="0" width="116" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.72" stroke="#4F46E5" stroke-opacity="0.30"/>
-      <text x="198" y="16" text-anchor="middle" fill="#3730A3" class="pill">Pure Rust HALs</text>
-
-      <rect x="268" y="0" width="128" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.72" stroke="#0D9488" stroke-opacity="0.30"/>
-      <text x="332" y="16" text-anchor="middle" fill="#115E59" class="pill">Redmi K50 rubens</text>
-    </g>
+    <text x="440" y="106" text-anchor="middle" fill="#1E3A5F" font-size="44" letter-spacing="2.5" class="title">Snownight</text>
+    <text x="440" y="140" text-anchor="middle" fill="#2B6CB0" font-size="15" letter-spacing="1.6" class="sub">Catinst  ·  Snow, Night &amp; Code</text>
 
     <rect x="0.5" y="0.5" width="879" height="229" rx="15.5" stroke="#2B6CB0" stroke-opacity="0.2"/>
   </g>
